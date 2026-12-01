@@ -15,7 +15,7 @@
 
 <p>
   <a href="https://basicapp.xihanfun.com"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-basicapp.xihanfun.com-0f766e?style=flat-square" /></a>
-  <a href="https://qm.qq.com/q/qYp1Urv3z2"><img alt="QQ Group" src="https://img.shields.io/badge/QQ_Group-462371834-EB1923?style=flat-square&logo=tencentqq&logoColor=white" /></a>
+  <a href="https://qm.qq.com/q/VS40ld0zKs"><img alt="QQ Group" src="https://img.shields.io/badge/QQ_Group-749791256-EB1923?style=flat-square&logo=tencentqq&logoColor=white" /></a>
 </p>
 
 </div>
@@ -62,4 +62,4 @@ The BasicApp backend builds on Framework and its frontend on UI; the designers b
 - Every project is open source under the MIT License; the open-source editions are complete and free for commercial use.
 - The code is hosted on [GitHub](https://github.com/XiHanFun) (primary), [Gitee](https://gitee.com/XiHanFun) and [GitCode](https://gitcode.com/XiHanFun) (synced mirrors), and issues and pull requests are welcome on any of them.
 - Before contributing code, please read the [contributing guide](https://github.com/XiHanFun/.github/blob/main/CONTRIBUTING.md) and the [Contributor Covenant](https://github.com/XiHanFun/.github/blob/main/CODE_OF_CONDUCT.md).
-- QQ group: [462371834](https://qm.qq.com/q/qYp1Urv3z2) · Email: me@xihanfun.com
+- QQ group: [749791256](https://qm.qq.com/q/VS40ld0zKs) · Email: me@xihanfun.com

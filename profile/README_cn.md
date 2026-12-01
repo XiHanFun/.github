@@ -15,7 +15,7 @@
 
 <p>
   <a href="https://basicapp.xihanfun.com"><img alt="在线体验" src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-basicapp.xihanfun.com-0f766e?style=flat-square" /></a>
-  <a href="https://qm.qq.com/q/qYp1Urv3z2"><img alt="QQ 群" src="https://img.shields.io/badge/QQ_%E7%BE%A4-462371834-EB1923?style=flat-square&logo=tencentqq&logoColor=white" /></a>
+  <a href="https://qm.qq.com/q/VS40ld0zKs"><img alt="QQ 群" src="https://img.shields.io/badge/QQ_%E7%BE%A4-749791256-EB1923?style=flat-square&logo=tencentqq&logoColor=white" /></a>
 </p>
 
 </div>
@@ -62,4 +62,4 @@ BasicApp 的后端引用 Framework，前端引用 UI；设计器建立在 UI 之
 - 全部项目以 MIT 许可证开源，开源版完整可用、可以商用。
 - 代码在 [GitHub](https://github.com/XiHanFun)（主库）、[Gitee](https://gitee.com/XiHanFun) 与 [GitCode](https://gitcode.com/XiHanFun)（同步备库）三处托管，Issue 与 PR 在哪一处提都收得到。
 - 提交代码前请阅读[贡献指南](https://github.com/XiHanFun/.github/blob/main/CONTRIBUTING_cn.md)与[贡献者公约](https://github.com/XiHanFun/.github/blob/main/CODE_OF_CONDUCT_cn.md)。
-- QQ 群：[462371834](https://qm.qq.com/q/qYp1Urv3z2) · 邮箱：me@xihanfun.com
+- QQ 群：[749791256](https://qm.qq.com/q/VS40ld0zKs) · 邮箱：me@xihanfun.com

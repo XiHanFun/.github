@@ -25,4 +25,4 @@
 - 邮箱：me@xihanfun.com
 - 社区官网：https://www.xihanfun.com
 - 社区文档：https://docs.xihanfun.com
-- 交流群：[462371834](https://qm.qq.com/q/qYp1Urv3z2)
+- 交流群：[749791256](https://qm.qq.com/q/VS40ld0zKs)

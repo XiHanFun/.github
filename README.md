@@ -25,4 +25,4 @@ The product list and taglines on the organization homepage follow the [website](
 - Email: me@xihanfun.com
 - Organization website: https://www.xihanfun.com
 - Organization documentation: https://docs.xihanfun.com
-- QQ group: [462371834](https://qm.qq.com/q/qYp1Urv3z2)
+- QQ group: [749791256](https://qm.qq.com/q/VS40ld0zKs)
